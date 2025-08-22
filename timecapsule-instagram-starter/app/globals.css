@@ -1,0 +1,16 @@
+:root { --bg:#0b0c10; --card:#15171e; --text:#e6e6e6; --muted:#9aa3af; --accent:#7c93ff; }
+*{ box-sizing:border-box }
+html,body{ padding:0; margin:0; background:var(--bg); color:var(--text); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans;}
+a{ color:var(--accent); text-decoration:none }
+.container{ max-width:1000px; margin:0 auto; padding:24px }
+.card{ background:var(--card); border-radius:14px; padding:16px; box-shadow: 0 4px 24px rgba(0,0,0,.2); }
+.grid{ display:grid; gap:12px; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+.btn{ background:var(--accent); color:white; border:none; padding:10px 14px; border-radius:10px; cursor:pointer; }
+.input{ background:#0f1117; color:var(--text); border:1px solid #252a33; padding:10px 12px; border-radius:10px; width:100%; }
+.toolbar{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.photo{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:10px; }
+.year{ font-size:20px; font-weight:600; margin:8px 0 12px; color:#f1f5f9 }
+.small{ color:var(--muted); font-size:12px }
+.header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:16px }
+.badge{ font-size:12px; padding:4px 8px; border-radius:999px; background:#1f2430; color:#cbd5e1 }
+.flex{ display:flex; gap:12px; align-items:center }
